@@ -1,0 +1,47 @@
+[
+  {
+    "id": "07b9cab7-2dc0-499d-8dad-b51f1e388f50",
+    "date": "2025-08-23",
+    "team_member": "Praneeth",
+    "yesterday": "",
+    "today": "",
+    "blockers": "",
+    "timestamp": "2025-08-23T19:12:32.224661"
+  },
+  {
+    "id": "b0ed4065-2730-45b5-bc5e-8a167663face",
+    "date": "2025-08-23",
+    "team_member": "Praneeth",
+    "yesterday": "completed sarosoft email outreach\n",
+    "today": "Research and humanizing email content and created a workflow for balvais and tested with few details ",
+    "blockers": "gemini halugation",
+    "timestamp": "2025-08-23T19:14:40.176363"
+  },
+  {
+    "id": "e3e99fc5-c803-4f25-b8ad-8be7a9b5136d",
+    "date": "2025-08-23",
+    "team_member": "Sujith",
+    "yesterday": "QA",
+    "today": "English",
+    "blockers": "maths doubts",
+    "timestamp": "2025-08-23T19:18:53.236477"
+  },
+  {
+    "id": "2c5fb1b0-feb4-488d-8a00-40189e232dd7",
+    "date": "2025-08-23",
+    "team_member": "Sujith",
+    "yesterday": "bnnfn",
+    "today": "gnxfgnd",
+    "blockers": "fghrt",
+    "timestamp": "2025-08-23T19:38:38.033446"
+  },
+  {
+    "id": "ef0f5778-b50b-4d3c-a90e-d37331626034",
+    "date": "2025-08-24",
+    "team_member": "Sujith",
+    "yesterday": "vgvhj",
+    "today": "vcgh",
+    "blockers": "cgvh",
+    "timestamp": "2025-08-24T07:36:23.848012"
+  }
+]
